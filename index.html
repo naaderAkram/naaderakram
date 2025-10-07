@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nader's page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background-color: #333;
+      color: white;
+      padding: 1em;
+      text-align: center;
+    }
+    nav {
+      background-color: #444;
+      display: flex;
+      justify-content: center;
+    }
+    nav a {
+      color: white;
+      padding: 1em;
+      text-decoration: none;
+    }
+    nav a:hover {
+      background-color: #666;
+    }
+    .hero {
+      background: url('https://via.placeholder.com/1200x400?text=Welcome+to+Nader\'s+Store') center/cover no-repeat;
+      height: 400px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2em;
+      font-weight: bold;
+    }
+    .products {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      padding: 2em;
+    }
+    .product {
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 250px;
+      margin: 1em;
+      padding: 1em;
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      height: auto;
+    }
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 1em;
+      margin-top: 2em;
+    }
+  </style>
+</head>
+<body>
+<script src="index.js"></script>
+
+  <header>
+    <h1>Nader's first page!</h1>
+  </header>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">Men</a>
+    <a href="#">Women</a>
+    <a href="#">Kids</a>
+    <a href="#">Contact</a>
+  </nav>
+  <div class="hero">
+    Discover Your Style
+  </div>
+  <section class="products">
+    <div class="product">
+      <img src="https://via.placeholder.com/250x300?text=Men's+Jacket" alt="Men's Jacket" />
+      <h3>Men's Jacket</h3>
+      <p>$49.99</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/250x300?text=Women's+Dress" alt="Women's Dress" />
+      <h3>Women's Dress</h3>
+      <p>$39.99</p>
+    </div>
+    <div class="product">
+      <img src="https://via.placeholder.com/250x300?text=Kids+T-Shirt" alt="Kids T-Shirt" />
+      <h3>Kids T-Shirt</h3>
+      <p>$19.99</p>
+    </div>
+  </section>
+  <footer>
+    &copy; 2025 Nader's first page. All rights reserved.
+  </footer>
+</body>
+</html>
